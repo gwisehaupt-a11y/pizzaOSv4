@@ -1,0 +1,6 @@
+streamlit>=1.40,<2
+SQLAlchemy>=2.0,<3
+graphviz>=0.20
+pandas>=2.2,<4
+
+altair>=5,<7
